@@ -1,0 +1,23 @@
+== Bronze
+2026-09-28 08:46:46     331568 orders.csv
+2026-09-28 08:46:44       7351 users.csv
+== Quota memoire : pause de Trino, Polaris et PostgreSQL (scale 0, rien n'est supprime)
+deployment.apps/trino-coordinator scaled
+deployment.apps/polaris scaled
+statefulset.apps/polaris-postgresql scaled
+pod/trino-coordinator-59f9888b96-2bf7f condition met
+pod/polaris-7b89bb58c6-6fbwc condition met
+2000Mi / 4Gi
+== server.xml + ConfigMap
+configmap/hop-web-server-xml created
+== Manifeste hop-web.yaml
+== Secret hop-s3
+secret/hop-s3 created
+== Deploiement
+persistentvolumeclaim/hop-web-data created
+deployment.apps/hop-web created
+service/hop-web created
+ingress.networking.k8s.io/hop-web-user-k-mohamedtelmidy-ece created
+Waiting for deployment "hop-web" rollout to finish: 0 of 1 updated replicas are available...
+deployment "hop-web" successfully rolled out
+Hop Web : https://hop-web-user-k-mohamedtelmidy-ece.lab.adm.adaltas.cloud

@@ -1,0 +1,1 @@
+{"name":"onyxia","description":"","region":"us-east-1","partSize":"5MB","cacheTtlSeconds":"5","authenticationType":"DEFAULT","endpoint":"https://${AWS_S3_ENDPOINT}","pathStyleAccess":true,"accessKey":"","secretKey":"","sessionToken":"","credentialsFile":"","profileName":""}

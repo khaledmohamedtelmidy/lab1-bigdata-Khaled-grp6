@@ -1,0 +1,16 @@
+2026/11/27 09:10:26 - HopRun - Referencing environment 'hop-project-development' for project hop-project' in Development
+2026/11/27 09:10:26 - HopRun - Enabling project 'hop-project'
+2026/11/27 09:10:26 - HopRun - Two-way password encoder initialized with plugin ID 'Hop' for project 'hop-project'
+2026/11/27 09:10:27 - HopRun - Starting pipeline: /home/hop/hop-project/pipelines/silver-users.hpl
+2026/11/27 09:10:27 - silver-users - Executing this pipeline using the Local Pipeline Engine with run configuration 'local'
+2026/11/27 09:10:27 - silver-users - Execution started for pipeline [silver-users]
+2026/11/27 09:10:27 - Text file input.0 - Opening file: file:///tmp/data/bronze/users.csv
+2026/11/27 09:10:27 - Text file input.0 - Finished processing (I=51, O=0, R=0, W=50, U=1, E=0)
+2026/11/27 09:10:27 - String operations.0 - Finished processing (I=0, O=0, R=50, W=50, U=0, E=0)
+2026/11/27 09:10:27 - Select values.0 - Finished processing (I=0, O=0, R=50, W=50, U=0, E=0)
+2026/11/27 09:10:27 - Regex evaluation.0 - Finished processing (I=0, O=0, R=50, W=50, U=0, E=0)
+2026/11/27 09:10:27 - Filter rows.0 - Finished processing (I=0, O=0, R=50, W=50, U=0, E=0)
+2026/11/27 09:10:28 - Parquet file output.0 - Finished processing (I=0, O=50, R=50, W=50, U=0, E=0)
+2026/11/27 09:10:28 - silver-users - Pipeline duration : 1.483 seconds [  1.483" ]
+HopRun exit.
+2026/11/27 09:10:28 - silver-users - Execution finished on a local pipeline engine with run configuration 'local'
